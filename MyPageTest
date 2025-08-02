@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+    <title>IzFun Page</title>
+    <body style="background-color: mediumpurple;">
+        <h1 style="font-size: 100px;">IzFun</h1>
+        <p style="font-size: 50px;">Welcome To IzFun Page!</p>
+        <a href="https://www.patreon.com/izfun"> <p style="font-size: 40px;">Support Me On Patreon!</p></a>
+        <a href="https://izfun.itch.io/"> <p style="font-size: 40px;">IzFun Games</p></a>
+        <img src="Icon-Myame Mlem.png" alt="Oc Myame">
+
+
+
+
+    </body>
+
+
+</html>
